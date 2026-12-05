@@ -1,0 +1,7 @@
+# Library yang dibutuhkan EggMarket (butuh Python 3.11 atau lebih baru)
+streamlit>=1.68,<2.0
+pandas>=2.2
+pillow>=10.1
+
+# Hanya untuk menjalankan tes otomatis (python -m pytest)
+pytest>=8.0
